@@ -22,7 +22,7 @@ import top_api as api
 
 # ================= НАСТРОЙКИ =================
 load_dotenv(os.path.join(os.path.dirname(__file__), '.env'), interpolate=False)
-BOT_TOKEN = "8991205946:AAFbbmCtSS9CwX6WK9AxB5qit1LE8Ty0nG4"  # Вставь токен от @BotFather между кавычками. Не публикуй его.
+BOT_TOKEN = "POTOM"
 BOT_TOKEN = BOT_TOKEN.strip() or os.getenv("BOT_TOKEN", "").strip()
 # =============================================
 
