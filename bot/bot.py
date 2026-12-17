@@ -1,4 +1,3 @@
-"""Запуск, вход и выбор команды. Начни чтение с функции handle_message."""
 import asyncio
 import os
 from datetime import date, datetime, timedelta
@@ -17,8 +16,8 @@ load_dotenv(Path(__file__).with_name(".env"), interpolate=False)
 BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
 dp = Dispatcher()
 
-# Ключ в обоих словарях — номер пользователя Telegram.
-logins = {}  # Пустая строка — ждём логин. Если логин уже есть, ждём пароль.
+# Ключ в обоих словарях номер пользователя Telegram.
+logins = {}  # Пустая строка ждём логин. Если логин уже есть, ждём пароль.
 users = {}   # Здесь только те, кто вошёл в журнал.
 
 # Кнопка и соответствующая ей команда обрабатываются одинаково.
