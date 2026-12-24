@@ -1,4 +1,0 @@
-@echo off
-cd /d "%~dp0"
-".venv\Scripts\python.exe" "bot\bot.py"
-if errorlevel 1 pause
